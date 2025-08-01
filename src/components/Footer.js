@@ -8,7 +8,7 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-content">
         <div className="footer-section">
-          <h3 className="footer-logo">Pioneer</h3>
+          <h3 className="footer-logo">Harper & Whitman</h3>
           <p className="footer-description">
             Connecting talent with opportunity through innovative technology and personalized matching.
           </p>
@@ -53,7 +53,7 @@ const Footer = () => {
 
       <div className="footer-bottom">
         <div className="footer-bottom-content">
-          <p>&copy; 2024 Pioneer. All rights reserved.</p>
+          <p>&copy; 2024 Harper & Whitman Global Solutions. All rights reserved.</p>
           <p>Made with ❤️ for job seekers everywhere</p>
         </div>
       </div>

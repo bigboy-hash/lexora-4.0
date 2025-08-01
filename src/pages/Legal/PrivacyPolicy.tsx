@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const PrivacyPolicy = () => {
@@ -8,7 +7,7 @@ const PrivacyPolicy = () => {
         <div className="legal-content">
           <h1>Privacy Policy</h1>
           <div className="last-updated">Last updated: December 2024</div>
-          
+
           <section>
             <h2>Information We Collect</h2>
             <p>

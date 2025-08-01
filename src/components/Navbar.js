@@ -19,7 +19,7 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="nav-container">
         <Link to="/" className="nav-logo">
-          <img src="/whitlog.png" alt="Harper & Whitman" className="nav-logo-img" />
+          <img src="/whitlog.png" alt="Harper & Whitman Global Solutions" className="nav-logo-img" />
           <span className="nav-logo-text">Harper & Whitman</span>
         </Link>
         

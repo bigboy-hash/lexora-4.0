@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const TermsOfService = () => {
@@ -8,11 +7,11 @@ const TermsOfService = () => {
         <div className="legal-content">
           <h1>Terms of Service</h1>
           <div className="last-updated">Last updated: December 2024</div>
-          
+
           <section>
             <h2>Acceptance of Terms</h2>
             <p>
-              By using Pioneer's services, you agree to be bound by these Terms of Service. 
+              By using Harper & Whitman's services, you agree to be bound by these Terms of Service. 
               If you do not agree to these terms, please do not use our platform.
             </p>
           </section>
@@ -47,7 +46,7 @@ const TermsOfService = () => {
           <section>
             <h2>Intellectual Property</h2>
             <p>
-              The Pioneer platform and its content are protected by copyright, trademark, 
+              The Harper & Whitman platform and its content are protected by copyright, trademark, 
               and other intellectual property laws. You may not copy, modify, or distribute 
               our content without permission.
             </p>
@@ -56,7 +55,7 @@ const TermsOfService = () => {
           <section>
             <h2>Limitation of Liability</h2>
             <p>
-              Pioneer shall not be liable for any indirect, incidental, special, or consequential 
+              Harper & Whitman shall not be liable for any indirect, incidental, special, or consequential 
               damages arising from your use of our platform.
             </p>
           </section>
@@ -73,7 +72,7 @@ const TermsOfService = () => {
             <h2>Contact Information</h2>
             <p>
               For questions about these Terms of Service, please contact us at 
-              legal@pioneer.com or through our contact page.
+              legal@harperandwhitman.com or through our contact page.
             </p>
           </section>
         </div>
