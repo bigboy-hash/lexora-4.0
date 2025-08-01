@@ -19,7 +19,8 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="nav-container">
         <Link to="/" className="nav-logo">
-          Pioneer
+          <img src="/whitlog.png" alt="Harper & Whitman" className="nav-logo-img" />
+          <span className="nav-logo-text">Harper & Whitman</span>
         </Link>
         
         <div className={`nav-menu ${isMenuOpen ? 'active' : ''}`}>
