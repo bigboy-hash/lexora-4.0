@@ -1,5 +1,5 @@
 import React from 'react';
-import AppRoutes from './routes/AppRoutes.tsx';
+import AppRoutes from './routes/AppRoutes';
 import AdminLoginModal from './components/AdminLoginModal';
 import useAdminAccess from './hooks/useAdminAccess';
 import './App.css';
