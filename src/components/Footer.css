@@ -20,12 +20,24 @@
 }
 
 .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
   font-size: 1.8rem;
   font-weight: bold;
   background: linear-gradient(45deg, #ffd700, #ff6b6b);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+.footer-logo-img {
+  height: 35px;
+  width: auto;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 6px;
+  padding: 3px 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
 .footer-description {

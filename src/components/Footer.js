@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './Footer.css';
@@ -8,20 +7,21 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-content">
         <div className="footer-section">
-          <div className="footer-brand">
-            <img src="/whitlog.png" alt="Harper & Whitman Global Solutions" className="footer-logo-img" />
-            <h3 className="footer-logo">Harper & Whitman</h3>
+            <div className="footer-logo">
+              <img src="/whitlog.png" alt="Harper & Whitman" className="footer-logo-img" />
+              Harper & Whitman Global Solutions
+            </div>
+            <p className="footer-description">
+              Connecting exceptional talent with innovative companies worldwide. 
+              Your career journey starts here.
+            </p>
+            <div className="social-links">
+              <a href="#" className="social-link">📘</a>
+              <a href="#" className="social-link">🐦</a>
+              <a href="#" className="social-link">💼</a>
+              <a href="#" className="social-link">📧</a>
+            </div>
           </div>
-          <p className="footer-description">
-            Connecting talent with opportunity through innovative technology and personalized matching.
-          </p>
-          <div className="social-links">
-            <a href="#" className="social-link">📘</a>
-            <a href="#" className="social-link">🐦</a>
-            <a href="#" className="social-link">💼</a>
-            <a href="#" className="social-link">📷</a>
-          </div>
-        </div>
 
         <div className="footer-section">
           <h4>For Job Seekers</h4>
