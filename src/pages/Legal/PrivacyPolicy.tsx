@@ -54,7 +54,7 @@ const PrivacyPolicy = () => {
             <h2>Contact Us</h2>
             <p>
               If you have any questions about this Privacy Policy, please contact us at 
-              privacy@pioneer.com or through our contact page.
+              privacy@harperandwhitman.com or through our contact page.
             </p>
           </section>
         </div>

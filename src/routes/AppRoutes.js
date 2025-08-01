@@ -13,8 +13,8 @@ import ApplicationTracking from '../pages/ApplicationTracking';
 import Billing from '../pages/Billing';
 import Login from '../pages/Auth/Login';
 import Register from '../pages/Auth/Register';
-import PrivacyPolicy from '../pages/Legal/PrivacyPolicy';
-import TermsOfService from '../pages/Legal/TermsOfService';
+import PrivacyPolicy from '../pages/Legal/PrivacyPolicy.tsx';
+import TermsOfService from '../pages/Legal/TermsOfService.tsx';
 import AdminPanel from '../pages/AdminPanel';
 
 const AppRoutes = () => {
