@@ -1,4 +1,3 @@
-
 .footer {
   background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
   color: white;
@@ -99,13 +98,13 @@
     gap: 2rem;
     text-align: center;
   }
-  
+
   .footer-bottom-content {
     flex-direction: column;
     gap: 0.5rem;
     text-align: center;
   }
-  
+
   .social-links {
     justify-content: center;
   }

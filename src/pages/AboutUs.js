@@ -61,7 +61,7 @@ const AboutUs = () => {
             <h1>Pioneering the Future of Work</h1>
             <p>
               We're on a mission to transform how people find meaningful careers and how companies 
-              discover exceptional talent. Founded in 2020, Pioneer has helped thousands of 
+              discover exceptional talent. Founded in 2020, Harper & Whitman Global Solutions has helped thousands of 
               professionals take the next step in their careers.
             </p>
           </div>
@@ -75,7 +75,7 @@ const AboutUs = () => {
             <div className="story-content">
               <h2>Our Story</h2>
               <p>
-                Pioneer was born from a simple observation: the traditional job search process 
+                Harper & Whitman Global Solutions was born from a simple observation: the traditional job search process 
                 was broken. Job seekers spent countless hours applying to positions that weren't 
                 the right fit, while employers struggled to find qualified candidates.
               </p>
